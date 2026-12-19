@@ -77,6 +77,8 @@ Total Columns: 9
 Independent Features (X): 8
 
 Target Variable (y): 1
+
+
 ⚙️ Machine Learning Workflow
 
 Data Collection: Load the car dataset and understand its structure.
