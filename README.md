@@ -158,5 +158,3 @@ Building data-driven solutions for real-world problems.
 👨‍💻 Author
 
 Chetan Chavan
-
-Machine Learning | Data Analytics | Python | SQL
